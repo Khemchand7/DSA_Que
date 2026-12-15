@@ -9,7 +9,7 @@ public:
 
         // Resize pSum to the same size as nums and initialize all elements to 0
         // This is necessary to avoid out-of-bounds access
-        pSum.resize(n);
+        pSum.resize(n, 0);
 
         // First element of prefix sum is same as the first element of input
         pSum[0] = nums[0];
